@@ -1,0 +1,18 @@
+html {
+    color: #fcba03;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#coconut {
+    width: 500px;
+    border-radius: 50px;
+    opacity: 1;
+    transition: 1s;
+}
+
+#coconut:hover {
+    opacity: 0.6;
+}
